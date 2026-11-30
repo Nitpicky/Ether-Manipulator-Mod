@@ -246,6 +246,10 @@ public final class Fx {
     public static void captureDepth() {
         depthReady = false;
         if (ShaderCompat.shadersActive()) return;
+        // Entities queued so far aren't drawn yet: players (and anything else drawn see-through,
+        // like armour or held items) are only flushed later, so without this their depth was
+        // missing and effects showed through the body in third person
+        Minecraft.getInstance().renderBuffers().bufferSource().endBatch();
         RenderTarget main = Minecraft.getInstance().getMainRenderTarget();
         int prev = GL11.glGetInteger(GL30.GL_FRAMEBUFFER_BINDING);
         if (layer == null) {

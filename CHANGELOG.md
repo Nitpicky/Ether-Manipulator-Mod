@@ -3,6 +3,14 @@
 Versions are MAJOR.FEATURE.PATCH. A version that isn't marked as a release rolls into the
 next release's notes.
 
+## 1.0.3 (release)
+
+### Changes
+- Set names can be up to 48 characters.
+
+### Fixes
+- Effects no longer show through your body in third person.
+
 ## 1.0.2 (release)
 
 ### Sets
@@ -34,8 +42,8 @@ next release's notes.
 - Growth no longer breaks grass and flowers.
 - Jumping as you fire no longer catches your own shot.
 - Animals flee from the beam, and tamed wolves join in on what you hit with it or shoot.
-- Pasting a set that matches your current build no longer hides it until you click another set.
-- Alt + scroll no longer also switches mode when you scroll right as you press Alt.
+- Pasted sets show up right away.
+- Alt + scroll no longer switches mode.
 
 ## 1.0.1 (release)
 
