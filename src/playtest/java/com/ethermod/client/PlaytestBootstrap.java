@@ -367,10 +367,10 @@ public final class PlaytestBootstrap {
                                                 + (z - 1.0)
                                                 + " {Invisible:1b,NoGravity:1b,CustomName:'\"mmcam\"',Rotation:[90f,5f]}");
                             });
-            case 175 -> {
-                sideCamera(mc, true);
-                opts.keyAttack.setDown(true);
-            }
+            // idle first: the tool as held at rest (arm hanging), to check the third-person grip
+            case 170 -> sideCamera(mc, true);
+            case 173 -> shot(mc, "04a_idle_side_view");
+            case 175 -> opts.keyAttack.setDown(true);
             case 185 -> shot(mc, "04_beam_side_view");
             case 205 -> shot(mc, "05_beam_side_view_later");
             case 210 -> {
