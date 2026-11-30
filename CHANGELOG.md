@@ -8,6 +8,9 @@ next release's notes.
 ### Changes
 - Set names can be up to 48 characters.
 
+### Fixes
+- Effects no longer show through your body in third person.
+
 ## 1.0.2 (release)
 
 ### Sets
