@@ -10,6 +10,7 @@ next release's notes.
 
 ### Fixes
 - Effects no longer show through your body in third person.
+- The Manipulator sits properly in the hand in third person.
 
 ## 1.0.2 (release)
 
