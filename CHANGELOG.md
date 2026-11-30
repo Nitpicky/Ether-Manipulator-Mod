@@ -3,7 +3,7 @@
 Versions are MAJOR.FEATURE.PATCH. A version that isn't marked as a release rolls into the
 next release's notes.
 
-## 1.0.3
+## 1.0.3 (release)
 
 ### Changes
 - Set names can be up to 48 characters.
